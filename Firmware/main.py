@@ -1,6 +1,9 @@
+import controller
+import pong
 
-while True:
-    pass
+controller.controllerSetup()
+
+pong.play()
     
 
     
