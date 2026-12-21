@@ -1,6 +1,9 @@
 import time
+from controller import controllerSetup
 import controller
 from ili9341 import color565
+
+controllerSetup()
 
 W = 320
 H = 240
