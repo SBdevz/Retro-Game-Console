@@ -40,7 +40,7 @@ def pressed(btn):
     else:
         return False
 
-def range(number, lowest, highest):
+def clamp(number, lowest, highest):
     if number < lowest:
         return lowest
     if number > highest:
@@ -90,7 +90,7 @@ def play():
 
         old_player_y = player_y
         player_y = player_y + joy_y() * PlayerPaddleSpeed
-        player_y = range(player_y, 0, H - PaddleH)
+        player_y = clamp(player_y, 0, H - PaddleH)
 
         if player_y != old_player_y:
             move_paddle(display, player_x, old_player_y, player_y)
@@ -104,7 +104,7 @@ def play():
         elif target_y < computer_y - AISpeed:
             computer_y = computer_y - AISpeed
 
-        computer_y = range(computer_y, 0, H - PaddleH)
+        computer_y = clamp(computer_y, 0, H - PaddleH)
 
         if computer_y != old_computer_y:
             move_paddle(display, computer_x, old_computer_y, computer_y)

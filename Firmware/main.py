@@ -1,13 +1,14 @@
 import controller
-from gameExample import exampleGame
 import time
+import pong
 
 controller.controllerSetup()
 
 
 while True:
-    if controller.switch.value() == 0: 
-        pass
+    pong.play()
+
+
     time.sleep_ms(20)
 
 

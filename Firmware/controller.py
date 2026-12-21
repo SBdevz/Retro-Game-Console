@@ -19,7 +19,7 @@ def controllerSetup():
     joySwitch = Pin(26, Pin.IN, Pin.PULL_UP)
 
     spi = SPI(2, baudrate=40000000, sck=Pin(18), mosi=Pin(23), miso=Pin(19))
-    display = ili9341.Display(spi, dc=Pin(2), cs=Pin(15), rst=Pin(4), width=240, height=320, rotate=90)
+    display = ili9341.Display(spi, dc=Pin(2), cs=Pin(15), rst=Pin(4), width=320, height=240, rotation=90)
 
 
 
