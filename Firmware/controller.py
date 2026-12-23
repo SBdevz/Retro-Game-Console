@@ -6,11 +6,10 @@ import time
 consoleRunning = -1
 
 def controllerSetup():
-    global button_One, button_Two, switch, joyX, joyY, joySwitch, spi, display
+    global button_One, button_Two, joyX, joyY, joySwitch, spi, display
 
     button_One = machine.Pin(16, machine.Pin.IN, Pin.PULL_UP)
     button_Two = machine.Pin(17, machine.Pin.IN, Pin.PULL_UP)
-    switch = machine.Pin(12, machine.Pin.IN, Pin.PULL_UP)
 
     joyX = ADC(Pin(34))
     joyY = ADC(Pin(35))

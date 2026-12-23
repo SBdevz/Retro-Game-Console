@@ -18,7 +18,6 @@
       "left": 139.8,
       "attrs": {}
     },
-    { "type": "wokwi-slide-switch", "id": "sw1", "top": -120.4, "left": -35.3, "attrs": {} },
     {
       "type": "wokwi-pushbutton",
       "id": "btn1",
@@ -67,9 +66,7 @@
     [ "esp:19", "lcd1:MISO", "purple", [ "h86.4", "v-201.6", "h412.8", "v374.4", "h-67.2" ] ],
     [ "joystick1:HORZ", "esp:34", "cyan", [ "v38.4", "h-153.6", "v-182.4", "h-124.8", "v182.4" ] ],
     [ "joystick1:VERT", "esp:35", "violet", [ "v48", "h-134.4", "v-201.6", "h-124.8", "v201.6" ] ],
-    [ "esp:26", "joystick1:SEL", "orange", [ "h-38.25", "v-124.8", "h201.6", "v67.2", "h105.6" ] ],
-    [ "esp:GND.1", "sw1:1", "black", [ "h-47.85", "v-192", "h86.4" ] ],
-    [ "esp:12", "sw1:2", "#8f4814", [ "v-9.6", "h-57.45", "v-163.2", "h105.6" ] ]
+    [ "esp:26", "joystick1:SEL", "orange", [ "h-38.25", "v-124.8", "h201.6", "v67.2", "h105.6" ] ]
   ],
   "dependencies": {}
 }

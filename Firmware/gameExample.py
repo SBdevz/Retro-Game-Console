@@ -39,9 +39,7 @@ def exampleGame():
     last_color = None
 
     while True:
-        if controller.switch.value() != 0:
-            display.clear(black)
-            return
+        display.clear(black)
 
         joy_x, joy_y, btn1_pressed, btn2_pressed, joy_btn_pressed = read_inputs()
 
