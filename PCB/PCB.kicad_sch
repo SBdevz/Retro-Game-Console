@@ -2492,6 +2492,12 @@
 		(uuid "75b05d9b-e7b2-49cf-beed-e7a7c79f9ccc")
 	)
 	(junction
+		(at 123.19 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "919cf459-53d1-4e1d-bb24-0525c2183da7")
+	)
+	(junction
 		(at 165.1 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2502,12 +2508,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e396d01e-4988-408b-85e8-0697ae3f92f9")
-	)
-	(junction
-		(at 171.45 86.36)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ecd142a6-920c-4fac-be2b-ff3958e90251")
 	)
 	(no_connect
 		(at 161.29 100.33)
@@ -2604,6 +2604,17 @@
 			(type default)
 		)
 		(uuid "07fdbd30-4e48-4e50-97db-9d19be595533")
+	)
+	(wire
+		(pts
+			(xy 123.19 82.55) (xy 123.19 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "0839ef18-ce1a-4645-b7af-8caa4799b254")
 	)
 	(wire
 		(pts
@@ -2814,17 +2825,6 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 86.36) (xy 171.45 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 0 0 0 1)
-		)
-		(uuid "5d6d9c07-25b5-4d14-9ea1-8c763c5382db")
-	)
-	(wire
-		(pts
 			(xy 102.87 125.73) (xy 134.62 125.73)
 		)
 		(stroke
@@ -2864,6 +2864,17 @@
 			(color 0 0 0 1)
 		)
 		(uuid "62e777b1-a5b6-4891-8e5b-d4f72168ca75")
+	)
+	(wire
+		(pts
+			(xy 172.72 86.36) (xy 172.72 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "65ef144d-80ad-48bb-b6ac-2cf8208cd46f")
 	)
 	(wire
 		(pts
@@ -2917,6 +2928,17 @@
 			(type default)
 		)
 		(uuid "79a2e250-0aee-4372-944b-fa819089f4b2")
+	)
+	(wire
+		(pts
+			(xy 181.61 86.36) (xy 172.72 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "806f928c-d005-4467-9129-71b0b6b281cb")
 	)
 	(wire
 		(pts
@@ -3067,7 +3089,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 74.93) (xy 171.45 86.36)
+			(xy 171.45 74.93) (xy 171.45 109.22)
 		)
 		(stroke
 			(width 0)
@@ -3120,6 +3142,17 @@
 	)
 	(wire
 		(pts
+			(xy 172.72 82.55) (xy 123.19 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "ce01790b-eac5-48b9-ace8-0490180f9485")
+	)
+	(wire
+		(pts
 			(xy 170.18 125.73) (xy 165.1 125.73)
 		)
 		(stroke
@@ -3149,17 +3182,6 @@
 			(color 0 0 0 1)
 		)
 		(uuid "d07c6cf5-e560-4a68-90de-7139410f024f")
-	)
-	(wire
-		(pts
-			(xy 171.45 86.36) (xy 171.45 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 0 0 0 1)
-		)
-		(uuid "d1561545-171d-474e-a419-4dc94daebc6d")
 	)
 	(wire
 		(pts
@@ -3724,7 +3746,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x15_P2.54mm_Vertical"
 			(at 156.21 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -3844,7 +3866,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
 			(at 176.53 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -3922,7 +3944,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 			(at 135.89 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -4003,7 +4025,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical"
 			(at 186.69 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -4105,7 +4127,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
 			(at 184.15 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -4190,7 +4212,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
 			(at 110.49 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -4280,7 +4302,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x15_P2.54mm_Vertical"
 			(at 139.7 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -4400,7 +4422,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
 			(at 176.53 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -4478,7 +4500,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
 			(at 114.3 109.22 0)
 			(hide yes)
 			(show_name no)
